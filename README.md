@@ -1,5 +1,3 @@
-
-
 # 🎓 CampusQuery – Smart College Information System
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
@@ -70,4 +68,13 @@ CampusQuery_Agentic_AI/
 ├── tests/                   # Query routing & response validation tests
 ├── requirements.txt         # Python dependencies
 ├── run_app.bat              # One-click Windows launch script
-└── .gitignore               # Excludes .env, .venv, and cache files
+└── .gitignore               # Excludes .env, .venv,
+
+Author & Project Details
+Developed By: Rupali Srivastava (25001602046)
+
+Program: Master of Computer Applications (MCA), 2025–2026
+
+University: J. C. Bose University of Science & Technology, YMCA, Faridabad
+
+Project Supervisor: Dr. Vedpal, Department of Computer Science & Applications
