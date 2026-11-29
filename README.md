@@ -71,10 +71,8 @@ CampusQuery_Agentic_AI/
 └── .gitignore               # Excludes .env, .venv,
 
 Author & Project Details
-Developed By: Rupali Srivastava (25001602046)
-
-Program: Master of Computer Applications (MCA), 2025–2026
-
+Developed By: Rupali Srivastava 
+Program: Master of Computer Applications (MCA), 2025–2027
 University: J. C. Bose University of Science & Technology, YMCA, Faridabad
 
-Project Supervisor: Dr. Vedpal, Department of Computer Science & Applications
+
