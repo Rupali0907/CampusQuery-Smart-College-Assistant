@@ -1,0 +1,26 @@
+CAMPUSQUERY – START HERE (WINDOWS)
+
+1. Extract CampusQuery_Agentic_AI.zip.
+2. Open the extracted CampusQuery_Agentic_AI folder in VS Code.
+3. Open Terminal > New Terminal.
+4. Check: python --version  (Python 3.12.x is recommended)
+5. Create environment (skip if you already have .venv):
+   py -3.12 -m venv .venv
+6. Activate:
+   .\.venv\Scripts\Activate.ps1
+   If blocked:
+   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+   .\.venv\Scripts\Activate.ps1
+7. Install:
+   python -m pip install --upgrade pip
+   pip install -r requirements.txt
+8. Copy .env.example and rename the copy to .env.
+9. Open .env and replace PASTE_YOUR_API_KEY_HERE with your own DashScope API key.
+10. Run:
+    streamlit run app/main.py
+11. Open the localhost URL printed in the terminal.
+
+IMPORTANT:
+- Do not send your API key to anyone or upload .env to GitHub.
+- If qwen3-max is unavailable for your account, change QWEN_MODEL in .env to a Qwen model your account supports.
+- The sample university data is not official admissions guidance. Add verified content from your university prospectus.

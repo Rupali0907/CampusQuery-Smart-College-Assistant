@@ -1,0 +1,56 @@
+[
+  {
+    "topic": "University identity",
+    "content": "J.C. Bose University of Science and Technology, YMCA is located in Faridabad, Haryana, India. Verify current details on the official university website.",
+    "keywords": [
+      "YMCA",
+      "Faridabad",
+      "location",
+      "university"
+    ]
+  },
+  {
+    "topic": "MCA programme",
+    "content": "The university offers postgraduate programmes. MCA programme availability, intake, fee, duration, and current admission rules must be verified from the latest official prospectus or department notice before making a decision.",
+    "keywords": [
+      "MCA",
+      "computer applications",
+      "postgraduate",
+      "course"
+    ]
+  },
+  {
+    "topic": "Admissions and eligibility",
+    "content": "Admission eligibility and selection criteria can change by academic session. Students should consult the latest official admission brochure and university notices. Do not rely on this demo dataset for final eligibility decisions.",
+    "keywords": [
+      "admission",
+      "eligibility",
+      "criteria",
+      "application",
+      "documents"
+    ]
+  },
+  {
+    "topic": "Facilities",
+    "content": "For current information about library, laboratories, hostel, transport, sports, and other campus facilities, consult the university's official website or student services.",
+    "keywords": [
+      "library",
+      "lab",
+      "laboratory",
+      "hostel",
+      "facilities",
+      "campus"
+    ]
+  },
+  {
+    "topic": "Official information",
+    "content": "This prototype contains a small sample dataset only. It is not an official university source and does not automatically scrape or update university pages.",
+    "keywords": [
+      "official",
+      "contact",
+      "website",
+      "source",
+      "help"
+    ]
+  }
+]
